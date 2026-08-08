@@ -1,0 +1,26 @@
+lead_id,company_name,industry,company_size,job_title,website_activity,email_open_rate,email_clicks,content_downloaded,conversion_action,last_engagement_days
+1,AlphaTech Solutions,Technology,500+,CEO/Founder/Owner,pricing_page,78,5,True,demo_request,1
+2,Nova Logistics,Logistics,201-500,Director,multiple_pages,62,3,True,consultation_request,3
+3,Prime Healthcare,Healthcare,500+,VP/Head,pricing_page,70,4,True,demo_request,2
+4,Vertex Systems,Technology,51-200,Manager,multiple_pages,45,2,False,brochure_download,10
+5,BluePeak Finance,Finance,201-500,Director,pricing_page,65,3,True,demo_request,4
+6,Horizon Retail,Retail,11-50,Manager,single_visit,20,0,False,cta_click,15
+7,SecureCore Technologies,Technology,500+,CEO/Founder/Owner,pricing_page,80,6,True,demo_request,1
+8,UrbanEdge Construction,Construction,51-200,Senior Specialist,no_visit,5,0,False,none,45
+9,NextGen Education,Education,11-50,Junior/Assistant,single_visit,10,0,False,none,60
+10,CloudBridge Services,Technology,201-500,VP/Head,multiple_pages,55,2,True,consultation_request,6
+11,Meridian Health Group,Healthcare,51-200,Director,pricing_page,58,3,False,brochure_download,8
+12,Ironclad Manufacturing,Other,500+,Manager,single_visit,25,1,False,cta_click,20
+13,Summit Capital Partners,Finance,500+,CEO/Founder/Owner,pricing_page,68,4,True,demo_request,2
+14,Greenfield Agriculture,Other,11-50,Junior/Assistant,no_visit,0,0,False,none,90
+15,Pinnacle Consulting Group,Other,51-200,Director,multiple_pages,40,1,False,brochure_download,12
+16,Redwood Logistics,Logistics,11-50,Manager,single_visit,15,0,False,none,30
+17,Sapphire Software Labs,Technology,51-200,VP/Head,pricing_page,60,3,True,consultation_request,5
+18,Coastal Retail Co,Retail,1-10,Junior/Assistant,no_visit,0,0,False,none,100
+19,Ember Energy Solutions,Other,201-500,Manager,multiple_pages,35,1,False,cta_click,18
+20,Lighthouse Legal Services,Other,11-50,Senior Specialist,single_visit,20,0,False,none,40
+21,Crestview Realty,Other,1-10,Manager,no_visit,5,0,False,none,70
+22,Falcon Freight Systems,Logistics,500+,Director,pricing_page,50,2,True,consultation_request,7
+23,BrightPath Learning,Education,51-200,VP/Head,multiple_pages,42,1,False,brochure_download,14
+24,Titan Steelworks,Construction,201-500,Manager,single_visit,18,0,False,cta_click,25
+25,Vantage Insurance Group,Finance,51-200,Director,pricing_page,52,2,True,demo_request,3

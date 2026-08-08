@@ -1,0 +1,26 @@
+rank,lead_id,company_name,industry,company_size,job_title,industry_score,company_size_score,job_role_score,website_score,engagement_score,intent_score,total_score,lead_category
+1,1,AlphaTech Solutions,Technology,500+,CEO/Founder/Owner,20,15,15,15,15,25,105,Hot
+2,7,SecureCore Technologies,Technology,500+,CEO/Founder/Owner,20,15,15,15,15,25,105,Hot
+3,13,Summit Capital Partners,Finance,500+,CEO/Founder/Owner,15,15,15,15,15,25,100,Hot
+4,3,Prime Healthcare,Healthcare,500+,VP/Head,15,15,12,15,15,25,97,Hot
+5,5,BluePeak Finance,Finance,201-500,Director,15,12,13,15,15,25,95,Hot
+6,17,Sapphire Software Labs,Technology,51-200,VP/Head,20,10,12,15,15,20,92,Hot
+7,25,Vantage Insurance Group,Finance,51-200,Director,15,10,13,15,10,25,88,Hot
+8,22,Falcon Freight Systems,Logistics,500+,Director,12,15,13,15,10,20,85,Hot
+9,10,CloudBridge Services,Technology,201-500,VP/Head,20,12,12,10,10,20,84,Hot
+10,2,Nova Logistics,Logistics,201-500,Director,12,12,13,10,15,20,82,Hot
+11,11,Meridian Health Group,Healthcare,51-200,Director,15,10,13,15,10,10,73,Warm
+12,4,Vertex Systems,Technology,51-200,Manager,20,10,8,10,10,10,68,Warm
+13,23,BrightPath Learning,Education,51-200,VP/Head,10,10,12,10,10,10,62,Warm
+14,15,Pinnacle Consulting Group,Other,51-200,Director,2,10,13,10,10,10,55,Warm
+15,19,Ember Energy Solutions,Other,201-500,Manager,2,12,8,10,10,8,50,Cold
+16,12,Ironclad Manufacturing,Other,500+,Manager,2,15,8,5,10,8,48,Cold
+17,24,Titan Steelworks,Construction,201-500,Manager,5,12,8,5,5,8,43,Cold
+18,6,Horizon Retail,Retail,11-50,Manager,8,6,8,5,5,8,40,Cold
+19,16,Redwood Logistics,Logistics,11-50,Manager,12,6,8,5,5,0,36,Cold
+20,9,NextGen Education,Education,11-50,Junior/Assistant,10,6,2,5,5,0,28,Cold
+21,8,UrbanEdge Construction,Construction,51-200,Senior Specialist,5,10,5,0,5,0,25,Cold
+22,20,Lighthouse Legal Services,Other,11-50,Senior Specialist,2,6,5,5,5,0,23,Cold
+23,21,Crestview Realty,Other,1-10,Manager,2,3,8,0,5,0,18,Cold
+24,18,Coastal Retail Co,Retail,1-10,Junior/Assistant,8,3,2,0,0,0,13,Cold
+25,14,Greenfield Agriculture,Other,11-50,Junior/Assistant,2,6,2,0,0,0,10,Cold
